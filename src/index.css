@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-eater: "New Rocker", system-ui;
+}
+
+body {
+  font-family: "New Rocker", serif;
+  padding-inline: 0.5rem;
+}
